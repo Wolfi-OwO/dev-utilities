@@ -7,7 +7,7 @@ Three small tools from my own workflow: a GitLab issue importer, a GitLab time-t
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![Views](https://hits.sh/github.com/Wolfi-OwO/dev-utilities.svg?label=views&color=2f6f9f)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/dev-utilities.json)
 
 </div>
 
