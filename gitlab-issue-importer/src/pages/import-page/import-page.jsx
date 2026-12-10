@@ -438,7 +438,7 @@ function IssueImporter() {
                 type="password"
                 value={gitlabToken}
                 onChange={(e) => setGitlabToken(e.target.value)}
-                placeholder="glpat-xxxxxxxxxxxxxxxxxxxx"
+                placeholder="Personal access token"
                 className="w-full bg-white/5 border border-white/20 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gray-500"
               />
               <p className="text-xs text-gray-300 mt-2">
